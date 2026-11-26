@@ -49,3 +49,4 @@ The collection saves the ID returned by POST, uses it for the remaining CRUD req
 ## AI Use
 
 OpenAI Codex helped diagnose TypeScript import errors, connect routes to controllers, review JSON parsing and error handling, and draft the Postman collection and this README.
+# ExpressTypescript
